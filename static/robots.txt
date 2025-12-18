@@ -1,0 +1,6 @@
+# robots.txt for Physical AI and Humanoid Robotics Handbook
+
+User-agent: *
+Allow: /
+
+Sitemap: https://your-username.github.io/hackathon1/sitemap.xml
