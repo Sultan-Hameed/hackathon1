@@ -2,9 +2,9 @@
 description: "Tasks for properly initializing Docusaurus using official commands"
 ---
 
-# Tasks: 001-implement-docusaurus-setup
+# Tasks: 001-001-implement-docusaurus-setup
 
-**Input**: Design documents from `/specs/001-implement-docusaurus-setup/`
+**Input**: Design documents from `/specs/001-001-implement-docusaurus-setup/`
 **Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, contracts/
 
 ## Phase 1: Setup (Shared Infrastructure)
